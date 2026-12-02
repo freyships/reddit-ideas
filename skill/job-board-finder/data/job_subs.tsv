@@ -1,0 +1,248 @@
+# sub	role	sector   (role "general" = cross role job search subs; edit freely)
+jobs	general	general
+jobsearchhacks	general	general
+recruitinghell	general	general
+careerguidance	general	general
+Layoffs	general	general
+remotework	general	remote
+overemployed	general	remote
+findapath	general	general
+careerchange	general	general
+resumes	general	general
+GetEmployed	general	general
+jobhunting	general	general
+WorkOnline	general	remote
+digitalnomad	general	remote
+RemoteJobs	general	remote
+remotejs	general	remote
+EntryLevelJobs	entry level	entry level
+cscareerquestions	software engineer	tech
+ExperiencedDevs	software engineer	tech
+csMajors	new grad software	tech
+webdev	web developer	tech
+Frontend	frontend developer	tech
+devops	devops engineer	tech
+sysadmin	sysadmin	tech
+ITCareerQuestions	IT support	tech
+cybersecurity	cybersecurity	tech
+SecurityCareerAdvice	cybersecurity	tech
+dataengineering	data engineer	tech
+datascience	data scientist	tech
+analytics	data analyst	tech
+dataanalysis	data analyst	tech
+MachineLearning	machine learning engineer	tech
+learnmachinelearning	machine learning engineer	tech
+QualityAssurance	QA tester	tech
+gamedev	game developer	tech
+GameDevelopment	game developer	tech
+salesforce	Salesforce admin	tech
+SAP	SAP consultant	tech
+networking	network engineer	tech
+ProductManagement	product manager	tech
+prodmgmt	product manager	tech
+projectmanagement	project manager	business
+scrum	scrum master	business
+UXDesign	UX designer	creative
+userexperience	UX designer	creative
+UXResearch	UX researcher	creative
+techsales	tech sales	sales
+salesdevelopment	SDR	sales
+sales	sales	sales
+CustomerSuccess	customer success	sales
+accountmanagement	account manager	sales
+marketing	marketing	business
+DigitalMarketing	digital marketing	business
+SEO	SEO	business
+PPC	PPC marketer	business
+socialmedia	social media manager	creative
+content_marketing	content marketer	creative
+copywriting	copywriter	creative
+freelanceWriters	freelance writer	creative
+technicalwriting	technical writer	creative
+Journalism	journalist	creative
+editors	editor	creative
+graphic_design	graphic designer	creative
+GraphicDesigning	graphic designer	creative
+VideoEditing	video editor	creative
+Filmmakers	film crew	creative
+animation	animator	creative
+vfx	VFX artist	creative
+photography	photographer	creative
+architecture	architect	creative
+Accounting	accountant	finance
+CPA	CPA	finance
+Bookkeeping	bookkeeper	finance
+FinancialCareers	finance	finance
+financialplanning	financial planner	finance
+actuary	actuary	finance
+consulting	consultant	business
+humanresources	HR	business
+recruiting	recruiter	business
+Recruitment	recruiter	business
+supplychain	supply chain	logistics
+logistics	logistics	logistics
+procurement	procurement	logistics
+FreightBrokers	freight broker	logistics
+Truckers	truck driver	logistics
+TruckDrivers	truck driver	logistics
+CDL	CDL driver	logistics
+flightattendants	flight attendant	aviation
+flying	pilot	aviation
+aviation	aviation	aviation
+AirTrafficControl	air traffic controller	aviation
+AviationMaintenance	aircraft mechanic	aviation
+paralegal	paralegal	legal
+LawSchool	lawyer	legal
+Lawyertalk	lawyer	legal
+biglaw	lawyer	legal
+nursing	nurse	healthcare
+StudentNurse	new grad nurse	healthcare
+TravelNursing	travel nurse	healthcare
+nursepractitioner	nurse practitioner	healthcare
+CNA	CNA	healthcare
+medicalschool	physician	healthcare
+Residency	physician	healthcare
+physicianassistant	physician assistant	healthcare
+pharmacy	pharmacist	healthcare
+PharmacyTechnician	pharmacy tech	healthcare
+physicaltherapy	physical therapist	healthcare
+OccupationalTherapy	occupational therapist	healthcare
+slp	speech language pathologist	healthcare
+respiratorytherapy	respiratory therapist	healthcare
+Radiology	radiologic tech	healthcare
+radiologytechs	radiologic tech	healthcare
+medlabprofessionals	lab scientist	healthcare
+ems	EMT paramedic	healthcare
+Paramedics	EMT paramedic	healthcare
+DentalHygiene	dental hygienist	healthcare
+Dentistry	dentist	healthcare
+MedicalCoding	medical coder	healthcare
+medicalassistant	medical assistant	healthcare
+socialwork	social worker	healthcare
+therapists	therapist	healthcare
+psychologists	psychologist	healthcare
+VetTech	vet tech	healthcare
+Veterinary	veterinarian	healthcare
+Sonography	sonographer	healthcare
+publichealth	public health	healthcare
+clinicalresearch	clinical research	healthcare
+Teachers	teacher	education
+teaching	teacher	education
+TeachersInTransition	teacher career change	education
+Professors	professor	education
+AskAcademia	academic	education
+PhD	PhD	education
+labrats	lab researcher	education
+education	education	education
+specialed	special ed teacher	education
+ECEProfessionals	early childhood educator	education
+Substitute_Teachers	substitute teacher	education
+TEFL	ESL teacher	education
+InstructionalDesign	instructional designer	education
+Librarians	librarian	education
+Electricians	electrician	trades
+Plumbing	plumber	trades
+HVAC	HVAC tech	trades
+Welding	welder	trades
+Carpentry	carpenter	trades
+Construction	construction	trades
+ConstructionManagers	construction manager	trades
+Machinists	machinist	trades
+MechanicAdvice	auto mechanic	trades
+Justrolledintotheshop	auto mechanic	trades
+Lineman	lineman	trades
+elevators	elevator mechanic	trades
+IronWorkers	ironworker	trades
+Skookum	trades	trades
+Locksmith	locksmith	trades
+Diesel	diesel mechanic	trades
+Ironworker	ironworker	trades
+Firefighting	firefighter	government
+ProtectiveServices	security guard	government
+SecurityGuards	security guard	government
+policeofficers	police officer	government
+ProtectAndServe	police officer	government
+fednews	federal employee	government
+usajobs	federal employee	government
+CivilService	civil servant	government
+Military	military	government
+Veterans	veteran	government
+MilitaryTransition	veteran transition	government
+statejobs	state employee	government
+CivilEngineering	civil engineer	engineering
+MechanicalEngineering	mechanical engineer	engineering
+ElectricalEngineering	electrical engineer	engineering
+AskEngineers	engineer	engineering
+EngineeringStudents	engineering student	engineering
+ChemicalEngineering	chemical engineer	engineering
+PLC	controls engineer	engineering
+biotech	biotech	science
+Biochemistry	biochemist	science
+chemistry	chemist	science
+environmental_science	environmental scientist	science
+geology	geologist	science
+gis	GIS analyst	science
+ecology	ecologist	science
+wildlifebiology	wildlife biologist	science
+KitchenConfidential	cook chef	hospitality
+Chefit	chef	hospitality
+Serverlife	server	hospitality
+bartenders	bartender	hospitality
+TalesFromTheFrontDesk	hotel front desk	hospitality
+hospitality	hospitality	hospitality
+EventProduction	event production	hospitality
+eventplanning	event planner	hospitality
+Baking	baker	hospitality
+retail	retail	retail
+TalesFromRetail	retail	retail
+starbucksbaristas	barista	retail
+walmart	retail	retail
+amazonemployees	warehouse	logistics
+AmazonFC	warehouse	logistics
+UPS	delivery driver	logistics
+Fedexers	delivery driver	logistics
+CallCenterWorkers	call center	business
+callcentres	call center	business
+VirtualAssistant	virtual assistant	remote
+TransparentAI	AI trainer	ai
+DataAnnotationTech	data annotation	ai
+outlier_ai	AI trainer	ai
+remotetasks	data annotation	ai
+WFHJobs	remote work	remote
+beermoney	side gig	remote
+Upwork	freelancer	remote
+freelance	freelancer	remote
+Translation	translator	creative
+TranslationStudies	translator	creative
+voiceacting	voice actor	creative
+acting	actor	creative
+musicians	musician	creative
+audioengineering	audio engineer	creative
+Fashion	fashion	creative
+Interiordesign	interior designer	creative
+landscaping	landscaper	trades
+Arborists	arborist	trades
+farming	farmer	agriculture
+agriculture	agriculture	agriculture
+RealEstate	real estate agent	business
+CommercialRealEstate	commercial real estate	business
+Insurance	insurance agent	finance
+InsuranceProfessional	insurance agent	finance
+Banking	banker	finance
+nonprofit	nonprofit	business
+fundraising	fundraiser	business
+Grantwriting	grant writer	business
+Executives	executive	business
+caregiving	caregiver	healthcare
+nannies	nanny	hospitality
+Doulas	doula	healthcare
+massage	massage therapist	healthcare
+Hairstylist	hairstylist	retail
+Esthetics	esthetician	retail
+personaltraining	personal trainer	hospitality
+oilandgasworkers	oil and gas	trades
+Mining	miner	trades
+solar	solar installer	trades
+Railroading	railroad worker	logistics
+maritime	maritime	logistics
+Seaman	merchant mariner	logistics

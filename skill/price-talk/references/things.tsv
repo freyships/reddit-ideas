@@ -1,0 +1,224 @@
+# thing	niche	regex (case insensitive)	only in these sub niches (comma list, blank = anywhere)	g = generic fallback
+pet cremation	vet care	\bcremat|\bashes\b	vet care
+pet euthanasia	vet care	\beuthan|\bput (?:him|her|them|my \w+) down\b|\bpts\b|\bin.home euthanasia	vet care
+pet dental cleaning	vet care	\bdental\b|\bteeth cleaning|\bextraction	vet care
+spay or neuter	vet care	\bspay|\bneuter	vet care
+pet surgery	vet care	\bsurgery\b|\btplo\b|\bacl\b|\bcruciate|\bmass removal|\bforeign body|\bcystotomy|\bamputat	vet care
+pet diagnostics	vet care	\bx.?rays?\b|\bultrasound|\bbloodwork|\bblood work|\bblood panel|\bdiagnostic|\bbiopsy|\bmri\b|\bct scan	vet care
+emergency vet	vet care	\bemergency vet|\ber vet\b|\be.?vet\b|\bemergency (?:clinic|hospital|room)|\b(?:the |an )?er\b	vet care
+pet insurance	vet care	\binsurance\b|\bpremium\b|\bdeductible	vet care
+puppy or pet purchase	vet care	\bbreeder|\bpupp(?:y|ies)\b|\badoption fee|\brehoming fee|\bkitten\b	vet care
+dog training	vet care	\btrainer\b|\btraining\b|\bboard and train|\bbehaviorist	vet care
+pet grooming	vet care	\bgroom	vet care
+pet boarding and sitting	vet care	\bboarding\b|\bkennel|\bsitter\b|\bdog walker|\bdaycare\b	vet care
+horse board and care	vet care	\bfarrier|\bboard\b|\bstall\b|\blessons?\b|\bhorse\b	vet care
+vet visit	vet care	\bvet\b|\bvets\b|\bexam\b|\bclinic\b|\bmeds\b|\bmedication|\bbill\b	vet care	g
+body transport and repatriation	death care	\brepatriat|\btransport(?:ation)? (?:of the body|fee)|\bremovals?\b|\bfirst call	death care
+funeral	death care	\bfuneral|\bviewing\b|\bvisitation\b|\bembalm|\bmemorial service
+direct cremation	death care	\bdirect cremation
+cremation	death care	\bcremat|\bcremains
+burial plot and cemetery	death care	\bburial|\bcemeter|\bgrave ?site|\bplot\b|\bmausoleum|\bniche\b|\bopening and closing	death care
+headstone	death care	\bheadstone|\bgravestone|\bgrave marker|\bmonument\b|\bmarker\b	death care
+casket	death care	\bcasket|\bcoffin
+urn	death care	\burns?\b
+estate planning	estate and probate	\bestate plan|\bliving trust|\brevocable trust|\btrust (?:attorney|lawyer|package)|\ba will\b|\bwills\b|\bwill and trust|\bpower of attorney	estate and probate,legal,tax and finance
+probate	estate and probate	\bprobate
+assisted living	senior care	\bassisted living|\bindependent living|\bsenior living|\bcommunity\b	senior care
+memory care	senior care	\bmemory care
+nursing home	senior care	\bnursing home|\bskilled nursing|\bsnf\b|\blong.term care
+in home care	senior care	\bhome care|\bin.home|\bcaregivers?\b|\baides?\b|\bhome health|\bcompanion care	senior care
+roof	roofing	\broofs?\b|\broofing|\broofer|\bshingles?|\bre.?roof|\bdecking\b|\btpo\b|\bmetal roof
+gutters	roofing	\bgutters?\b|\bgutter guard|\bleaf guard
+heat pump or AC	hvac	\bheat pump|\bmini.?split|\ba/?c\b|\bair condition|\bcondenser|\bcentral air|\bac unit|\bhvac system|\bnew system|\b\d(?:\.\d)? ?ton\b	hvac,home remodeling,local,real estate
+furnace or boiler	hvac	\bfurnace|\bboiler
+ductwork	hvac	\bducts?\b|\bductwork
+hvac service call	hvac	\btune.?up|\bmaintenance plan|\bservice call|\bdiagnostic fee|\btrip charge|\brefrigerant|\bfreon|\brecharge	hvac
+hvac	hvac	\bhvac\b	hvac,home remodeling,real estate,local	g
+water heater	plumbing	\bwater heater|\btankless|\bhot water heater
+sewer line	plumbing	\bsewer|\bmain line|\blateral\b|\bscope\b
+repipe	plumbing	\bre.?pip
+septic	plumbing	\bseptic|\bleach field|\bdrain ?field|\bpump(?:ed|ing)? (?:the )?tank
+well drilling and pump	plumbing	\bwell pump|\bdrill(?:ed|ing)? (?:a |the )?well|\bnew well|\bwell (?:company|driller|guy)|\bpressure tank
+water treatment	plumbing	\bsoftener|\breverse osmosis|\bro system|\bfiltration|\bwhole.house filter|\bwater test
+plumber	plumbing	\bplumb|\bclog|\bsnake|\bhydro.?jet|\btoilet|\bleak\b|\bfaucet|\bshut.?off valve	plumbing	g
+electrical panel upgrade	electrical	\bpanel\b|\bservice upgrade|\b(?:100|125|150|200|320|400).?amp|\bmeter base	electrical,home remodeling,solar,real estate,hvac
+EV charger install	electrical	\bev charger|\blevel 2|\bwall connector|\bnema 14|\bcharger install
+standby generator	electrical	\bgenerac|\bstandby generator|\bwhole.house generator|\btransfer switch|\binterlock
+rewiring	electrical	\brewir|\bknob and tube|\baluminum wiring
+electrician	electrical	\belectrician|\bwiring|\boutlets?\b|\bcircuit	electrical	g
+solar system	solar	\bsolar\b|\bpanels\b|\b\d+(?:\.\d+)? ?kw\b|\bppw\b|\bper watt	solar,home remodeling,electrical,real estate
+home battery	solar	\bpowerwall|\bbattery backup|\bhome battery|\benphase battery|\bfranklin
+kitchen remodel	home remodeling	\bkitchen
+bathroom remodel	home remodeling	\bbathroom|\bshower\b|\btub\b|\bvanity
+flooring	home remodeling	\bflooring|\bfloors\b|\bnew floor|\blvp\b|\bhardwood|\bcarpet|\btile\b|\btiling
+concrete and driveway	home remodeling	\bdriveway|\bconcrete|\bpatio\b|\bslab\b|\bpavers?\b|\basphalt
+deck	home remodeling	\bdecks?\b|\bpergola|\bporch
+fence	home remodeling	\bfenc(?:e|es|ing)\b	home remodeling,landscaping and trees,local,real estate,vet care,home security
+insulation	home remodeling	\binsulat|\bspray foam|\bblown.in|\battic
+basement waterproofing	home remodeling	\bwaterproof|\bsump pump|\bfrench drain|\bencapsulat|\bcrawl ?space
+windows and doors	home remodeling	\bwindows\b|\bwindow replacement|\bpella|\bandersen|\brenewal by|\bexterior door|\bpatio door
+siding	home remodeling	\bsiding
+painting	home remodeling	\bpaint(?:ing|er|ers|ed)?\b	home remodeling,real estate,local
+drywall	home remodeling	\bdrywall|\bsheetrock|\bplaster
+cabinets and countertops	home remodeling	\bcabinet|\bcounter ?tops?|\bquartz|\bgranite
+addition or ADU	home remodeling	\baddition\b|\badu\b|\bgarage conversion|\bsecond story
+general contractor	home remodeling	\bcontractors?\b|\bgc\b|\bhandyman|\blabor\b|\bremodel|\breno(?:vation)?	home remodeling,real estate,local	g
+foundation repair	foundation and structure	\bfoundation|\bpiers?\b|\bunderpin|\bhelical|\bpolyjack|\bmudjack|\bleveling	foundation and structure,home remodeling,real estate
+structural engineer	foundation and structure	\bstructural engineer|\bengineer(?:'s)? (?:report|letter|visit)|\bengineer\b	foundation and structure,home remodeling,real estate,home building
+custom home build	home building	\bbuild(?:ing)? (?:a |our )?(?:house|home)|\bcustom home|\bnew build|\bbuilder\b|\bper (?:sq\w*|square)|\bstick built	home building,real estate
+barndominium	home building	\bbarndo
+tiny house	home building	\btiny (?:house|home)
+manufactured home	home building	\bmanufactured|\bmobile home|\bmodular|\bdouble.?wide|\bsingle.?wide|\blot rent
+pest control	pest control	\bpest control|\bexterminat|\bquarterly|\broaches|\bants\b|\bspray(?:ing)?\b	pest control,local,real estate
+bed bug treatment	pest control	\bbed ?bugs?|\bheat treat
+termite treatment	pest control	\btermite|\btent(?:ing|ed)?\b|\bfumigat
+mold remediation	pest control	\bmold\b|\bmould|\bremediat
+wildlife and rodent removal	pest control	\brodent|\bmice\b|\brats?\b|\braccoon|\bsquirrel|\bwildlife|\bexclusion|\bbats?\b	pest control,home remodeling,local,real estate
+tree removal and trimming	landscaping and trees	\btree removal|\bremov(?:e|ing|al of) (?:a |the |two |three )?(?:\w+ )?trees?\b|\bstumps?\b|\barborist|\btree service|\btrim(?:ming)?\b|\bpruning|\btrees?\b	landscaping and trees,home remodeling,local,real estate
+lawn service	landscaping and trees	\bmow(?:ing)?\b|\blawn (?:service|care|guy|company)|\bfertiliz|\baeration|\boverseed	landscaping and trees,local
+landscaping project	landscaping and trees	\blandscap|\bsod\b|\bretaining wall|\bhardscap|\bgrading|\bmulch
+irrigation	landscaping and trees	\birrigation|\bsprinkler
+pressure washing	landscaping and trees	\bpressure wash|\bpower wash|\bsoft wash|\bwindow cleaning|\bhouse wash
+pool build	pools and spas	\bpool install|\binground|\bbuild(?:ing)? a pool|\bpool build|\bgunite|\bfiberglass pool|\bnew pool|\bvinyl pool|\bpool (?:quote|builder|company|project)	pools and spas,home remodeling,real estate
+pool service	pools and spas	\bpool service|\bpool clean|\bopening\b|\bclosing\b|\bpool guy|\bresurfac|\bliner\b	pools and spas
+pool upkeep and supplies	pools and spas	\bpool\b|\bpools\b|\bchlorine|\bpump\b|\bfilter\b|\bheater\b	pools and spas	g
+hot tub	pools and spas	\bhot ?tubs?|\bspa\b|\bjacuzzi
+sauna	pools and spas	\bsauna
+home security system	home security	\badt\b|\balarm|\bsecurity system|\bmonitoring|\bsimplisafe|\bcameras?\b|\bvivint
+locksmith	home security	\blocksmith|\brekey|\block ?out|\block(?:s)?\b	home security,local,car repair
+movers	moving	\bmovers?\b|\bmoving (?:company|companies|quote|quotes|cost|estimate)|\bpods\b|\bu.?pack|\bu.?box|\bpackers|\bcross.country move|\blong.distance move	moving,local,real estate
+home inspection	real estate	\binspect	real estate
+realtor commission	real estate	\bcommission|\brealtor fee|\bagent fee|\bbuyer.?s agent|\blisting agent|\bflat fee
+closing costs	real estate	\bclosing costs?\b|\btitle (?:insurance|company)|\bescrow
+appraisal	real estate	\bapprais	real estate
+property management	real estate	\bproperty manag|\bpm company|\bmanagement fee	real estate
+apartment rent	housing	\brent\b|\brents\b|\bapartment|\b1 ?br\b|\b2 ?br\b|\bstudio\b|\bone.bedroom|\btwo.bedroom|\blease\b	local,real estate
+house purchase	real estate	\bhouse\b|\bhome\b|\boffer\b|\bmortgage\b|\bdown payment	real estate	g
+appliance repair	appliances	\brepair (?:on|for)? ?(?:my |the |a )?(?:fridge|washer|dryer|dishwasher|oven)|\bfridge|\brefrigerator|\bwasher\b|\bdryer\b|\bdishwasher|\boven\b|\brange\b|\bcompressor|\bappliance	appliances,local
+mattress	appliances	\bmattress
+upholstery	appliances	\bupholster|\breupholster|\bfabric\b	appliances
+furniture	appliances	\bsofa|\bcouch|\bsectional|\bdining (?:table|set)|\bdresser|\bfurniture	appliances,local
+night guard	dental	\bnight ?guard|\bmouth ?guard|\bocclusal guard
+dental crown	dental	\bcrowns?\b|\bonlay	dental,health costs
+root canal	dental	\broot canal|\bendodont
+dental implant	dental	\bimplants?\b|\ball.on.(?:4|four|x)|\bbone graft	dental,health costs
+dental filling	dental	\bfillings?\b|\bcavit(?:y|ies)\b	dental
+wisdom teeth	dental	\bwisdom
+braces and aligners	dental	\binvisalign|\baligners?|\bbraces\b|\borthodont|\bretainer
+veneers	dental	\bveneers?
+dentures	dental	\bdentures?|\bpartial\b
+deep cleaning	dental	\bdeep clean|\bscaling|\bsrp\b|\bperio	dental
+tooth extraction	dental	\bextraction|\bpull(?:ed|ing)? (?:a |the )?tooth	dental
+dentist	dental	\bdentist|\bdental\b|\bcleaning|\bx.?rays?\b|\bexam\b	dental,health costs	g
+rhinoplasty	cosmetic	\brhino|\bnose job|\bseptoplasty
+breast augmentation	cosmetic	\bbreast aug|\bboob job|\bimplants?\b|\bbreast lift|\bbreast reduction|\bexplant	cosmetic
+tummy tuck	cosmetic	\btummy tuck|\babdominoplasty|\bmommy makeover
+liposuction and BBL	cosmetic	\blipo|\bbbl\b
+facelift	cosmetic	\bface.?lift|\bneck lift|\bdeep plane|\bbleph|\beyelid|\bbrow lift
+hair transplant	cosmetic	\bhair transplant|\bgrafts?\b|\bfue\b|\bfut\b|\bturkey\b	cosmetic
+LASIK and eye surgery	cosmetic	\blasik|\bprk\b|\bicl\b|\bsmile pro|\bsmile\b|\bcataract
+botox and filler	cosmetic	\bbotox|\bfiller|\bdysport|\bunits?\b|\bsyringe|\bmorpheus|\bmicroneedl	cosmetic,beauty and body
+laser hair removal	cosmetic	\blaser hair|\blhr\b|\belectrolysis
+plastic surgeon	cosmetic	\bsurgeon|\bsurgery|\bprocedure|\bconsult	cosmetic	g
+embryo storage	fertility and family	\bstorage\b|\bfrozen (?:embryos|eggs|babies)|\bstorage fee	fertility and family
+IVF	fertility and family	\bivf\b|\bretrieval|\bpgt|\bfet\b|\btransfer\b|\bembryo|\bstims?\b|\bcycle\b	fertility and family
+IUI	fertility and family	\biui\b
+egg freezing	fertility and family	\begg freez|\bfreez(?:e|ing) (?:my )?eggs
+surrogacy	fertility and family	\bsurroga|\bgestational carrier|\bgc\b	fertility and family
+adoption	fertility and family	\badoption|\bhome study|\bagency fee|\bfoster to adopt	fertility and family
+birth and delivery bill	fertility and family	\bdelivery|\bbirth\b|\bc.?section|\bepidural|\bhospital bill|\bnicu	fertility and family,health costs
+therapy session	mental health	\btherap|\bcounsel|\bsessions?\b|\bsliding scale|\bcopay	mental health
+ADHD or psych evaluation	mental health	\bevaluation|\beval\b|\bassessment|\btesting\b|\bneuropsych	mental health
+psychiatrist	mental health	\bpsychiatr|\bmed management|\bmeds\b|\bmedication|\badderall|\bvyvanse|\bprescription	mental health
+health insurance premium	health costs	\bpremiums?\b|\bmarketplace|\baca\b|\bcobra\b|\bdeductible|\bout.of.pocket max|\bplan\b	health costs
+hearing aids	health costs	\bhearing aids?|\bphonak|\boticon|\bcostco	health costs
+CPAP and sleep study	health costs	\bcpap|\bsleep study|\bresmed|\bmask\b|\binspire\b	health costs
+physical therapy	health costs	\bphysical therap|\bpt sessions?|\bpt\b|\bvisits?\b	health costs
+chiropractor	health costs	\bchiro|\badjustment
+imaging (MRI, CT)	health costs	\bmri\b|\bct scan|\bcat scan|\bimaging|\bultrasound|\bmammogram|\bx.?rays?\b	health costs,local
+ER and ambulance	health costs	\bemergency room|\ber visit|\bambulance|\burgent care|\ber\b	health costs,local
+medical procedure abroad	health costs	\babroad|\bmexico|\bturkey|\bthailand|\bcosta rica|\btijuana|\bcolombia	health costs
+medical bill	health costs	\bhospital|\bsurgery|\bdoctor|\bbill\b|\bvisit\b|\bclaim\b	health costs	g
+divorce lawyer	legal	\bdivorce|\bcustody|\bmediat|\bchild support|\balimony	legal
+DUI lawyer	legal	\bdui\b|\bdwi\b|\bowi\b
+personal injury	legal	\bpersonal injury|\bcontingency|\bpi (?:lawyer|attorney)|\bcar accident	legal
+bankruptcy	legal	\bbankruptcy|\bchapter (?:7|13)
+immigration lawyer and fees	legal	\bimmigration|\bvisa\b|\bgreen card|\buscis|\bfiling fee|\bi.?130|\bi.?485|\bn.?400|\bh.?1b|\bcitizenship|\bbiometrics|\bk.?1\b	legal
+criminal defense	legal	\bcriminal|\bdefense attorney|\bmisdemeanor|\bfelony|\bexpunge|\bpublic defender|\bcharges\b	legal
+eviction and landlord dispute	legal	\bevict|\bsecurity deposit|\bsmall claims	legal,real estate,local
+disability and workers comp lawyer	legal	\bssdi\b|\bssi\b|\bdisability|\bworkers.? comp|\bback pay	legal
+lawyer	legal	\blawyers?\b|\battorneys?\b|\bretainer|\bhourly rate|\bconsult|\blegal fees	legal	g
+tax preparer	tax and finance	\bcpa\b|\btax prep|\baccountant|\benrolled agent|\btax return|\bh&r|\bturbotax|\bfile my taxes|\btax pro	tax and finance,legal
+financial advisor	tax and finance	\badvis[eo]r|\baum\b|\bfee.only|\bfiduciary|\bplanner\b|\bwealth manag	tax and finance
+bookkeeping	tax and finance	\bbookkeep
+home and auto insurance	tax and finance	\bhome ?owners? insurance|\bhome insurance|\bauto insurance|\bcar insurance|\bpremium|\bpolicy|\bumbrella	tax and finance,car repair,real estate,local
+life insurance	tax and finance	\blife insurance|\bterm life|\bwhole life
+wedding venue	weddings	\bvenues?\b	weddings
+wedding photographer	weddings	\bphotograph|\bphoto package|\bengagement shoot|\bsecond shooter	weddings
+wedding videographer	weddings	\bvideograph|\bfilm(?:er|maker)?\b	weddings
+wedding DJ and band	weddings	\bdjs?\b|\bband\b|\bmusicians?|\bstring quartet	weddings
+wedding catering	weddings	\bcater|\bper plate|\bper head|\bper person|\bfood\b|\bbar package|\bbartend|\bopen bar	weddings
+wedding dress	weddings	\bdress|\bgown|\balterations|\bsuit\b|\btux	weddings
+wedding florist	weddings	\bflorist|\bflowers|\bfloral|\bbouquet|\bcenterpiece	weddings
+hair and makeup	weddings	\bmakeup|\bhmu\b|\bhair and makeup|\bmua\b	weddings
+wedding planner	weddings	\bplanner|\bcoordinator	weddings
+wedding cake	weddings	\bcakes?\b|\bdesserts?	weddings
+officiant	weddings	\bofficiant
+honeymoon	weddings	\bhoneymoon
+wedding total	weddings	\bwedding|\bguests?\b|\ball.in\b|\bbudget\b	weddings	g
+engagement ring	jewelry and watches	\bengagement ring|\bdiamonds?\b|\bcarat|\bct\b|\blab.?grown|\blgd\b|\bmoissanite|\bsapphire|\bsolitaire|\bsetting\b|\bring\b	jewelry and watches,weddings
+jewelry repair	jewelry and watches	\bresiz|\bsolder|\bprongs?\b|\brepair|\bjeweler|\bappraisal	jewelry and watches
+watch service	jewelry and watches	\bservic(?:e|ed|ing)\b|\boverhaul|\bwatchmaker|\bmovement	jewelry and watches
+watch	jewelry and watches	\bwatch(?:es)?\b|\brolex|\bomega|\bseiko|\btudor|\bgrey market|\bmsrp|\bad\b	jewelry and watches	g
+brakes	car repair	\bbrakes?\b|\brotors?\b|\bpads?\b|\bcalipers?	car repair
+transmission	car repair	\btransmission|\btrans\b|\bcvt\b|\bclutch
+engine repair	car repair	\bengine|\bhead gasket|\btiming (?:belt|chain)|\brebuild|\bmotor\b|\bwater pump|\bspark plugs?	car repair
+suspension and steering	car repair	\bstruts?\b|\bshocks?\b|\bcontrol arms?|\bsuspension|\btie rods?|\bball joints?|\bwheel bearings?	car repair
+car AC repair	car repair	\ba/?c\b|\bcompressor|\bair condition|\brecharge	car repair
+tires and alignment	car repair	\btires?\b|\balignment	car repair
+oil change	car repair	\boil change
+catalytic converter	car repair	\bcatalytic|\bcat converter
+detailing and ceramic coating	car repair	\bdetail|\bceramic|\bpaint correction|\bcoating	car repair
+paint protection film and wrap	car repair	\bppf\b|\bpaint protection|\bwrap\b|\bclear bra	car repair
+window tint	car repair	\btint
+body work and paint	car repair	\bbumper|\bbody ?work|\bdents?\b|\bpaint job|\bcollision|\bbody shop|\bpdr\b|\bscratch|\brepaint	car repair
+car purchase	car repair	\bout the door|\botd\b|\bmsrp|\bdealer|\bmarkup|\baddendum|\btrade.?in|\bfinance|\bapr\b|\blease\b|\bnew car|\bused car|\bwarrant(?:y|ies)	car repair
+mechanic	car repair	\bmechanic|\bshop\b|\blabor\b|\bdiagnos|\brepair|\bdealership	car repair	g
+boat and marina	boats and rv	\bslip\b|\bmarina|\bhaul.?out|\bbottom paint|\brepower|\boutboard|\blower unit|\bsurvey|\bboat\b|\bstorage\b	boats and rv
+RV and camper	boats and rv	\brvs?\b|\bcamper|\btravel trailer|\bfifth wheel|\bmotorhome|\bcampground|\bsite fee	boats and rv
+cruise	travel	\bcruise|\bcabin\b|\bbalcony|\bsuite\b|\bgratuit	travel
+Disney trip	travel	\bdisney|\bpark tickets?|\bgenie|\blightning lane|\bdeluxe resort|\bepic universe|\buniversal	travel
+hotel	travel	\bhotels?\b|\bper night|\ba night|\bryokan|\bhostel	travel,local
+flights	travel	\bflights?\b|\bairfare|\bplane tickets?|\bround.?trip|\bbusiness class	travel,local
+tours and guides	travel	\btours?\b|\bguide\b|\bexcursion|\bjr pass	travel
+vacation rental	travel	\bairbnb|\bvrbo|\bcleaning fee|\bshort.term rental|\bstr\b	travel
+travel spend	travel	\btrip\b|\bvacation|\bbudget\b|\bdaily spend|\bper day	travel	g
+college tuition	education	\btuition|\bcost of attendance|\bcoa\b|\bfinancial aid|\bnet price|\bscholarship|\bstudent loans?|\bcollege\b	education
+coding bootcamp	education	\bbootcamp
+MBA	education	\bmba\b|\bexecutive education	education
+tutoring and test prep	education	\btutor|\btest prep|\bsat prep|\bact prep|\bcollege consult|\bcounselor|\bessay coach|\blessons?\b	education,childcare
+homeschool program	education	\bcurriculum|\bco.?op|\bhomeschool	education
+CDL school	education	\bcdl\b|\btruck driving school|\bschool\b	education
+flight training	education	\bflight (?:training|school|lessons?)|\bppl\b|\bprivate pilot|\bcfi\b|\bcheckride|\bwet rate|\bdual\b|\bcessna|\bhour\b|\bhours\b	education
+scuba certification	education	\bscuba|\bopen water|\bpadi|\bdive\b|\bdives\b|\bcertif	education
+daycare	childcare	\bdaycare|\bday care|\bpreschool|\bchild ?care|\bpre.?k\b|\btuition\b|\bcenter\b	childcare,local
+nanny	childcare	\bnann(?:y|ies)|\bbabysit|\bsitter|\bnanny share	childcare,local
+au pair	childcare	\bau pair
+summer camp	childcare	\bsummer camp|\bcamp\b	childcare,local
+tattoo	beauty and body	\btattoo|\bsleeve|\bhalf.?day|\bfull.?day|\bshop minimum|\bdeposit|\bpiece\b|\bsession	beauty and body
+tattoo removal	beauty and body	\btattoo removal|\bpicoway|\bpico\b|\blaser removal
+piercing	beauty and body	\bpiercing|\btitanium|\bjewelry	beauty and body
+hair salon	beauty and body	\bhaircut|\bbalayage|\bhighlights|\bcolor(?:ing)?\b|\bstylist|\bsalon|\bcut\b|\bblonde|\bbleach|\bextensions	beauty and body,local
+nails	beauty and body	\bgel\b|\bmanicure|\bpedicure|\bmani\b|\bpedi\b|\bacrylics?\b|\bnails?\b|\bbiab	beauty and body
+lash extensions	beauty and body	\blash|\bfill\b	beauty and body
+piano and lessons	hobbies	\bpianos?\b|\btuning|\bsteinway|\byamaha|\bkawai|\blessons?\b|\bteacher	hobbies
+taxidermy	hobbies	\bmount\b|\bmounts\b|\btaxiderm|\bshoulder mount|\beuro\b|\bpedestal|\blife.?size	hobbies
+custom framing	hobbies	\bframing|\bframe\b|\bframed|\bmat\b|\bglass\b	hobbies
+golf	hobbies	\bclub fitting|\bfitting\b|\bmembership|\bgreens? fees?|\binitiation|\bround\b|\bclubs\b|\bdriver\b|\birons\b|\blesson	hobbies
+martial arts gym	hobbies	\bmembership|\bgym\b|\bdues\b|\bmonthly\b|\bgi\b|\bclasses\b|\bmat fee|\bdrop.?in	hobbies
+data recovery	tech repair	\bdata recovery|\brecover|\bclean room|\bdrive\b|\bssd\b|\bhdd\b	tech repair
+phone and device repair	tech repair	\bscreen|\bphone repair|\bbattery replacement|\bmicrosolder|\bboard repair|\bcharging port|\bbackglass|\biphone|\bipad|\bmacbook	tech repair,local
+website build	tech repair	\bwebsite|\bweb design|\bwordpress|\bshopify|\bweb developer|\bseo\b|\bhosting	tech repair
+gym and fitness	local	\bgym\b|\bpersonal trainer|\bpilates|\byoga|\bclasspass|\bmembership	local
+parking and tolls	local	\bparking|\bgarage spot|\btolls?\b|\bmeter\b	local
+restaurant and food	local	\brestaurant|\bdinner|\bbrunch|\bmenu\b|\bcocktail|\bbeer\b|\bpizza|\bsandwich|\bcoffee\b|\btasting menu|\bomakase|\bbagel	local

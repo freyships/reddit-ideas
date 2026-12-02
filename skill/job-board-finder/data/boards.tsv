@@ -1,0 +1,190 @@
+# name	aliases (pipe separated, matched as whole words, case insensitive)	domain	kind
+Indeed	indeed	indeed.com	general
+LinkedIn	linkedin|linked in	linkedin.com	general
+ZipRecruiter	ziprecruiter|zip recruiter	ziprecruiter.com	general
+Glassdoor	glassdoor	glassdoor.com	general
+Monster	monster\.com	monster.com	general
+CareerBuilder	careerbuilder	careerbuilder.com	general
+SimplyHired	simplyhired|simply hired	simplyhired.com	general
+Craigslist	craigslist	craigslist.org	general
+Google Jobs	google jobs	google.com	general
+Jobcase	jobcase	jobcase.com	general
+Snagajob	snagajob	snagajob.com	general
+Handshake	handshake	joinhandshake.com	entry level
+Hiring Cafe	hiring\.cafe|hiring cafe|hiringcafe	hiring.cafe	aggregator
+Jobright	jobright	jobright.ai	aggregator
+Simplify	simplify\.jobs|simplify jobs|simplify copilot	simplify.jobs	aggregator
+LinkedIn Premium	linkedin premium	linkedin.com	paid seeker
+FlexJobs	flexjobs|flex jobs	flexjobs.com	paid seeker
+The Ladders	the ladders|theladders|ladders\.com	theladders.com	paid seeker
+Teal	tealhq|teal hq	tealhq.com	tool
+Jobscan	jobscan	jobscan.co	tool
+Huntr	huntr	huntr.co	tool
+Wellfound	wellfound|angellist|angel\.co	wellfound.com	tech
+Dice	dice\.com|dice	dice.com	tech
+Built In	builtin|built in nyc|built in sf|built in austin|builtin\.com	builtin.com	tech
+Otta	otta|welcome to the jungle	welcometothejungle.com	tech
+Work at a Startup	workatastartup|work at a startup	workatastartup.com	tech
+HN Who is Hiring	who is hiring|whoishiring	news.ycombinator.com	tech
+Levels.fyi	levels\.fyi|levelsfyi	levels.fyi	tech
+Blind	teamblind|blind app	teamblind.com	tech
+Hired	hired\.com	hired.com	tech
+Arc	arc\.dev	arc.dev	tech
+Toptal	toptal	toptal.com	freelance
+Upwork	upwork	upwork.com	freelance
+Fiverr	fiverr	fiverr.com	freelance
+Contra	contra\.com	contra.com	freelance
+We Work Remotely	we work remotely|weworkremotely	weworkremotely.com	remote
+Remote OK	remoteok|remote ok	remoteok.com	remote
+Remotive	remotive	remotive.com	remote
+Remote.co	remote\.co	remote.co	remote
+Working Nomads	working nomads|workingnomads	workingnomads.com	remote
+Himalayas	himalayas\.app|himalayas	himalayas.app	remote
+JustRemote	justremote	justremote.co	remote
+Remote Rocketship	remote rocketship|remoterocketship	remoterocketship.com	remote
+Jobspresso	jobspresso	jobspresso.co	remote
+RepVue	repvue	repvue.com	sales
+Bravado	bravado	bravado.co	sales
+Sales Jobs Board	salesjobs|sales jobs board	salesjobs.com	sales
+Idealist	idealist	idealist.org	nonprofit
+Devex	devex	devex.com	nonprofit
+ReliefWeb	reliefweb	reliefweb.int	nonprofit
+Impactpool	impactpool	impactpool.org	nonprofit
+Climatebase	climatebase	climatebase.org	climate
+Work on Climate	work on climate	workonclimate.org	climate
+80000 Hours	80,?000 hours|80k hours	80000hours.org	nonprofit
+USAJobs	usajobs|usa jobs	usajobs.gov	government
+GovernmentJobs	governmentjobs|neogov	governmentjobs.com	government
+ClearanceJobs	clearancejobs|clearance jobs	clearancejobs.com	government
+CalCareers	calcareers	calcareers.ca.gov	government
+Hire Heroes	hire heroes	hireheroesusa.org	government
+HigherEdJobs	higheredjobs|higher ed jobs	higheredjobs.com	education
+Chronicle Vitae	chronicle vitae|chronicle of higher	chronicle.com	education
+Inside Higher Ed	inside higher ed|insidehighered	insidehighered.com	education
+AcademicJobsOnline	academicjobsonline|academic jobs online	academicjobsonline.org	education
+EdJoin	edjoin	edjoin.org	education
+SchoolSpring	schoolspring	schoolspring.com	education
+K12JobSpot	k12jobspot	k12jobspot.com	education
+Frontline Education	frontline education|applitrack	frontlineeducation.com	education
+Teach Away	teach away|teachaway	teachaway.com	education
+Daves ESL Cafe	esl cafe|eslcafe	eslcafe.com	education
+Nature Careers	nature careers	nature.com	science
+Science Careers	science careers|sciencecareers	sciencecareers.org	science
+BioSpace	biospace	biospace.com	science
+NewScientist Jobs	new scientist jobs	newscientist.com	science
+Texas A&M Wildlife Job Board	wildlife job board|tamu job board|texas a&m job board	wfscjobs.tamu.edu	science
+Conservation Job Board	conservation job board|conservationjobboard	conservationjobboard.com	science
+Vivian	vivian\.com|vivian health|vivian	vivian.com	healthcare
+Incredible Health	incredible health	incrediblehealth.com	healthcare
+Nurse.com	nurse\.com	nurse.com	healthcare
+Health eCareers	health ?ecareers	healthecareers.com	healthcare
+PracticeLink	practicelink	practicelink.com	healthcare
+Doximity	doximity	doximity.com	healthcare
+ShiftKey	shiftkey	shiftkey.com	healthcare gig
+Clipboard Health	clipboard health|clipboardhealth	clipboardhealth.com	healthcare gig
+Nomad Health	nomad health	nomadhealth.com	healthcare
+Aya	aya healthcare|aya	ayahealthcare.com	healthcare
+BluePipes	bluepipes	bluepipes.com	healthcare
+PTProgress	ptprogress	ptprogress.com	healthcare
+iHire	ihire	ihire.com	niche network
+Culinary Agents	culinary agents|culinaryagents	culinaryagents.com	hospitality
+Poached	poachedjobs|poached jobs|poached	poachedjobs.com	hospitality
+Hcareers	hcareers	hcareers.com	hospitality
+Instawork	instawork	instawork.com	hospitality gig
+Wonolo	wonolo	wonolo.com	gig
+Shiftsmart	shiftsmart	shiftsmart.com	gig
+Indeed Flex	indeed flex	indeedflex.com	gig
+Qwick	qwick	qwick.com	hospitality gig
+Mandy	mandy\.com|mandy	mandy.com	film
+Staff Me Up	staff me up|staffmeup	staffmeup.com	film
+ProductionHub	productionhub|production hub	productionhub.com	film
+Entertainment Careers	entertainmentcareers	entertainmentcareers.net	film
+Backstage	backstage	backstage.com	film
+Casting Networks	casting networks	castingnetworks.com	film
+Behance	behance	behance.net	design
+Dribbble	dribbble	dribbble.com	design
+Coroflot	coroflot	coroflot.com	design
+Working Not Working	working not working|workingnotworking	workingnotworking.com	design
+Krop	krop	krop.com	design
+AIGA Design Jobs	aiga	aiga.org	design
+Mediabistro	mediabistro	mediabistro.com	media
+JournalismJobs	journalismjobs	journalismjobs.com	media
+ProBlogger	problogger	problogger.com	media
+Superpath	superpath	superpath.co	media
+Archinect	archinect	archinect.com	architecture
+Archdaily	archdaily	archdaily.com	architecture
+eFinancialCareers	efinancialcareers	efinancialcareers.com	finance
+Robert Half	robert half|roberthalf	roberthalf.com	staffing
+Jooble	jooble	jooble.org	general
+CDLjobs	cdljobs	cdljobs.com	logistics
+TruckersReport	truckersreport|truckers report	thetruckersreport.com	logistics
+Conveyor	conveyor	conveyor.com	logistics
+JSfirm	jsfirm	jsfirm.com	aviation
+Climbto350	climbto350	climbto350.com	aviation
+AirlineApps	airlineapps	airlineapps.com	aviation
+Aviation Job Search	aviationjobsearch|aviation job search	aviationjobsearch.com	aviation
+Lawcrossing	lawcrossing	lawcrossing.com	legal
+Symplicity	symplicity	symplicity.com	legal
+Mercor	mercor	mercor.com	ai gig
+Outlier	outlier	outlier.ai	ai gig
+DataAnnotation	dataannotation|data annotation tech	dataannotation.tech	ai gig
+Alignerr	alignerr	alignerr.com	ai gig
+Micro1	micro1	micro1.ai	ai gig
+Remotasks	remotasks	remotasks.com	ai gig
+Prolific	prolific	prolific.com	ai gig
+Appen	appen	appen.com	ai gig
+TELUS International	telus	telusinternational.com	ai gig
+OneForma	oneforma	oneforma.com	ai gig
+Turing	turing\.com	turing.com	ai gig
+Handshake AI	handshake ai|handshake fellowship	joinhandshake.com	ai gig
+Rev	rev\.com	rev.com	gig
+ProZ	proz	proz.com	translation
+TranslatorsCafe	translatorscafe	translatorscafe.com	translation
+Belay	belay	belaysolutions.com	virtual assistant
+OnlineJobs.ph	onlinejobs\.ph|onlinejobs	onlinejobs.ph	virtual assistant
+Rigzone	rigzone	rigzone.com	energy
+EnergyJobline	energyjobline	energyjobline.com	energy
+Roadtechs	roadtechs	roadtechs.com	trades
+Tradesmen International	tradesmen international	tradesmeninternational.com	trades
+Union Hall	union hall	ibew.org	trades
+Care.com	care\.com	care.com	care
+Sittercity	sittercity	sittercity.com	care
+Workaway	workaway	workaway.info	travel
+Seasonal Jobs (CoolWorks)	coolworks|cool works	coolworks.com	seasonal
+Backdoor Jobs	backdoorjobs	backdoorjobs.com	seasonal
+DevITjobs	devitjobs	devitjobs.com	tech
+OmniJobs	omnijobs	omnijobs.io	tech
+AI Annotation Jobs	aiannotationjobs	aiannotationjobs.com	ai gig
+SkipTheDrive	skipthedrive	skipthedrive.com	remote
+Real Work From Anywhere	realworkfromanywhere	realworkfromanywhere.com	remote
+Begun	begun\.com	begun.com	healthcare gig
+ATS career pages	greenhouse\.io|lever\.co|ashbyhq|myworkdayjobs|workable\.com	greenhouse.io	ats
+Naukri	naukri	naukri.com	general
+Seek	seek\.com\.au	seek.com.au	general
+MoAIJobs	moaijobs	moaijobs.com	ai
+TechSalesJobs	techsalesjobs	techsalesjobs.org	sales
+Remote Sales Jobs	remote-sales-jobs	remote-sales-jobs.com	sales
+The Gig Letter	thegigletter|gig letter	thegigletter.com	game
+GameJobs.co	gamejobs\.co	gamejobs.co	game
+Remote Game Jobs	remotegamejobs	remotegamejobs.com	game
+ArtStation Jobs	artstation	artstation.com	game
+Work With Indies	workwithindies|work with indies	workwithindies.com	game
+Hitmarker	hitmarker	hitmarker.net	game
+ProductHired	producthired	producthired.com	product
+Productlist	productlist\.io	productlist.io	product
+InfoSec Jobs	infosec-jobs	infosec-jobs.com	security
+NinjaJobs	ninjajobs	ninjajobs.org	security
+CyberSecJobs	cybersecjobs	cybersecjobs.com	security
+NAAEE Jobs	naaee	naaee.org	science
+AcademicJobs	academicjobs\.com	academicjobs.com	education
+REEPJS	reepjs	reepjs.com	healthcare
+Nerd Werk	nerdwerk|nerd werk	nerdwerk.io	science
+Creative Fuego	creativefuego	creativefuego.com	design
+Remote100K	remote100k	remote100k.com	remote
+RemoteYeah	remoteyeah	remoteyeah.com	remote
+TEFL.com	tefl\.com	tefl.com	education
+Jobs.ac.uk	jobs\.ac\.uk	jobs.ac.uk	education
+Freelancer.com	freelancer\.com	freelancer.com	freelance
+PlumbingJobs	plumbingjobs	plumbingjobs.com	trades
+Lawjobs	lawjobs	lawjobs.com	legal
+Freelancermap	freelancermap	freelancermap.com	freelance

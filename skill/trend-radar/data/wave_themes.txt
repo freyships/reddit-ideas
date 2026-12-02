@@ -1,0 +1,20 @@
+# Themes for `subs.py waves`: name: regex matched against new sub names and descriptions.
+# Edit freely. One wave = several new subs about the same thing created within two years.
+glp1_peptides: glp|semaglut|tirzep|retatru|wegovy|ozempic|zepbound|mounjaro|peptide|orforglip|compounded
+ai_coding_agents: claude|vibe ?cod|codex|\bcursor\b|ai agents?|\bmcp\b|\bllms?\b|chatgpt|gemini|openai|antigravity|n8n|\bai (?:tools?|news|automation)
+ai_training_jobs: annotation|ai training|outlier|handshake ?ai|mercor|data label|dataannotation
+replica_shopping_agents: \breps?\b|replica|kakobuy|litbuy|hipobuy|mulebuy|cnfans|oopbuy|allchinabuy|pandabuy|repladies|repsaid|repwatch
+ugc_creator_gigs: \bugc\b|creator|influencer marketing|brand deal
+side_income: side ?hustle|make money|earn money|digital income|passive income|cash
+looksmaxing: looksmax|mog|psl|jawline|mewing
+matcha_tea: matcha
+world_cup_2026: world ?cup|fifa
+new_devices: \b(?:iphone|macbook|pixel ?\d+|galaxy|fitbit|switch ?2|steam ?machine|ayn|retroid|kindle|xteink|e-?reader|meta glasses|ray-?ban)
+buy_local_boycott: buyfrom|boycott|buy canadian|made in eu|buy european|buy american
+protest_immigration: \bice\b|protest|no kings|50501|deport|immigra
+cannabis_growing: cannabis|grow(?:ers|ing)? (?:weed|outdoor)|\blst\b|autoflower|thc|hemp
+fitness_over_30_40: 30\+|40\+|over ?40|over ?30|longevity|biohack|recomp|perimeno|menopaus
+startups_saas: saas|startup|founder|indie ?hack|acquire|micro ?saas
+remote_jobs_hiring: remote job|hiring|for ?hire|freelanc|job ?seek|careers
+sports_betting_prediction: kalshi|polymarket|prediction market|betting|parlay|sportsbook
+travel_moving_abroad: move abroad|expat|digital nomad|relocat|visa
